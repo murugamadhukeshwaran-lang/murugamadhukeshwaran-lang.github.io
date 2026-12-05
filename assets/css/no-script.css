@@ -1,0 +1,8 @@
+[data-aos] { opacity: 1 !important; transform: none !important; }
+#menu-toggle, #preloader { display: none !important; }
+@media (max-width: 1199px) {
+  .header { position: relative; left: 0; width: 100%; }
+  .header .profile-img { display: none; }
+  .navmenu ul { display: flex; flex-wrap: wrap; justify-content: center; }
+  .navmenu a { padding: .5rem; }
+}
